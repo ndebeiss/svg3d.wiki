@@ -6,4 +6,6 @@ Next functionalities coming :
 
 3. add usual scale transformation to jquery plugin.
 
+4. add a UI in order to interact with the SVG picture, rotation, translation, scale, camera moves.
+
 
