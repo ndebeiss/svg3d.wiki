@@ -3,7 +3,8 @@ Next functionalities coming :
 1. be able to modify the geographic distribution of the clones. DONE
 
 2. implement a "g" object grouping shape objects. DONE
-   2.1 add the possibility to sort the internal shapes of the "g" object.
+   
+     2.1 add the possibility to sort the internal shapes of the "g" object.
 
 3. add usual scale transformation to jquery plugin.
 
