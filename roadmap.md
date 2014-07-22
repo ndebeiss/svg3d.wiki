@@ -10,4 +10,6 @@ Next functionalities coming :
 
 4. add a UI in order to interact with the SVG picture, rotation, translation, scale, camera moves.
 
+5. add a shadow projection.
+
 
