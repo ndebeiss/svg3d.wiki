@@ -12,4 +12,8 @@ Next functionalities coming :
 
 5. add a shadow projection.
 
+6. move the filters of defs tags with the objects.
+
+
+
 
