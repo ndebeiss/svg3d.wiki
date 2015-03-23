@@ -14,6 +14,7 @@ Next functionalities coming :
 
 6. move the filters of defs tags with the objects.
 
+7. Add 3D lines (polyline is done).
 
 
 
