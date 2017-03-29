@@ -16,5 +16,9 @@ Next functionalities coming :
 
 7. Add 3D lines (polyline is done).
 
+8. Add light effects
+
+
+
 
 
